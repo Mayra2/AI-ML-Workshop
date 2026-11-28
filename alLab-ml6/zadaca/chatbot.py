@@ -21,7 +21,9 @@ class Uputa:
 def load_guides():
     guides = []
     for path in sorted((ROOT / "data").glob("*.md")):
-        title, answer, source, keywords = path.read_text(encoding="utf-8").strip().split("\n\n")
+        text = path.read_text(encoding="utf-8").strip()
+        title, body = text.split("\n\n", 1)
+        answer, source, keywords = body.rsplit("\n\n", 2)
         guides.append(Uputa(path.stem, title.removeprefix("# "), answer,
                             source.removeprefix("Izvor: "),
                             tuple(keywords.removeprefix("Ključne riječi: ").split())))

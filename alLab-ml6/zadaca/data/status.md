@@ -1,6 +1,11 @@
 # Provjera statusa dokumenta
 
-Status provjeri na e-servisu IDDEEA-e unosom JMB-a i broja zahtjeva. Broj zahtjeva je na potvrdi koju dobiješ pri predaji zahtjeva. Lične podatke upisuj u službeni e-servis.
+Status možeš provjeriti preko službenog e-servisa **IDDEEA-e**:
+
+1. Na potvrdi koju si dobila pri predaji zahtjeva pronađi **broj zahtjeva**.
+2. Na službenom e-servisu odaberi provjeru statusa ličnih dokumenata.
+3. Unesi **JMB** i broj zahtjeva. Podatke poput JMB-a i broja zahtjeva upisuj samo u službeni e-servis.
+4. Kad provjera pokaže da je dokument spreman za uručenje, možeš otići na šalter za preuzimanje u **Turalibegovoj 13**.
 
 Izvor: https://www.iddeea.gov.ba/digitalno-predstavljanje/
 

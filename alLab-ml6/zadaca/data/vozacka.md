@@ -1,6 +1,12 @@
 # Zamjena vozačke dozvole
 
-Za zamjenu oštećene ili dotrajale vozačke predaj zahtjev, prethodnu dozvolu i dokaz o uplati 60 KM. Ako mijenjaš podatke poput prezimena, priloži i dokaz o promjeni. Pri preuzimanju nove nadležni organ poništava staru dozvolu.
+Ako je vozačka oštećena ili dotrajala, za zamjenu pripremi:
+
+1. **Zahtjev za zamjenu vozačke dozvole.**
+2. **Prethodnu vozačku dozvolu** koju mijenjaš.
+3. **Dokaz o uplati 60 KM** za obrazac nove vozačke dozvole.
+
+Ako je razlog zamjene promjena podataka, poput prezimena, priloži i **dokaz o promjeni**. Zahtjev predaješ u sjedištu MUP-a TK. Pri preuzimanju nove dozvole nadležni organ poništava prethodnu.
 
 Izvor: https://muptk.ba/vozacka-dozvola
 
