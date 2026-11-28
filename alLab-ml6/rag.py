@@ -17,7 +17,7 @@ from pathlib import Path
 
 import numpy as np
 
-MODEL = "gpt-6-luna"
+MODEL = "gpt-4.1-mini"
 EMBED_MODEL = "text-embedding-3-small"
 CHUNK_SIZE = 800      # približna maksimalna dužina chunka u znakovima
 TOP_K = 4             # koliko chunkova ide u kontekst

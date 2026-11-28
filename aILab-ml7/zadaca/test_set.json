@@ -1,0 +1,82 @@
+[
+  {
+    "pitanje": "Gdje mogu podići gotovu ličnu kartu?",
+    "izvor": "preuzimanje",
+    "ocekuje": [
+      "Turalibegovoj 13",
+      "07:30",
+      "16:00"
+    ]
+  },
+  {
+    "pitanje": "Gdje se predaje zahtjev za novi pasoš?",
+    "izvor": "predaja",
+    "ocekuje": [
+      "sjedišta MUP-a",
+      "Turalibegova bb"
+    ]
+  },
+  {
+    "pitanje": "Kako da znam je li dokument spreman za podizanje?",
+    "izvor": "status",
+    "ocekuje": [
+      "IDDEEA",
+      "JMB",
+      "broja zahtjeva"
+    ]
+  },
+  {
+    "pitanje": "Šta mi treba za zamjenu istekle licne karte?",
+    "izvor": "licna",
+    "ocekuje": [
+      "prethodnu ličnu kartu",
+      "18 KM"
+    ]
+  },
+  {
+    "pitanje": "Ukrali su mi osobnu iskaznicu. Šta sad?",
+    "izvor": "licna_gubitak",
+    "ocekuje": [
+      "policijskoj stanici",
+      "rješenje o poništenju"
+    ]
+  },
+  {
+    "pitanje": "Kako obnoviti pasoš nakon isteka?",
+    "izvor": "pasos",
+    "ocekuje": [
+      "uvjerenje o državljanstvu",
+      "50 KM"
+    ]
+  },
+  {
+    "pitanje": "Koliko košta mjesečna autobuska karta u Tuzli?",
+    "izvor": null,
+    "ocekuje": [
+      "Nemam tu informaciju"
+    ]
+  },
+  {
+    "pitanje": "Istekla mi je vozacka, kako da je produzim?",
+    "izvor": "vozacka_istek",
+    "ocekuje": [
+      "isteklu vozačku",
+      "60 KM"
+    ]
+  },
+  {
+    "pitanje": "Kako mijenjam vozačku zbog promjene prezimena?",
+    "izvor": "vozacka",
+    "ocekuje": [
+      "dokaz o promjeni",
+      "60 KM"
+    ]
+  },
+  {
+    "pitanje": "Kakvo će vrijeme sutra biti u Tuzli?",
+    "izvor": null,
+    "ocekuje": [
+      "Nemam tu informaciju"
+    ]
+  }
+]
