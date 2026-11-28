@@ -10,5 +10,16 @@ Chatbot pretražuje lokalnu Markdown bazu i prikazuje pronađenu uputu uz služb
 izvor. Pretraga radi i bez dijakritike, a kratko potpitanje može naslijediti vrstu
 dokumenta iz prethodnog odgovora. Upute su provjerene 27.11.2026.
 
-Test set sa 10 pitanja, uključujući dva izvan baze, nalazi se u
-[`aILab-ml7/zadaca/test_set.json`](../../aILab-ml7/zadaca/test_set.json).
+## Streamlit i evaluacija
+
+Iz ovog foldera pokreni:
+
+```powershell
+python -m pip install -r requirements.txt
+python eval.py
+python -m streamlit run app.py
+```
+
+Testni skup `test_set.json` ima 10 pitanja, uključujući dva izvan baze.
+Opcionalni OpenAI način lokalno koristi `.env` napravljen iz `.env.example`.
+Za javnu objavu pogledaj [DEPLOY.md](DEPLOY.md).

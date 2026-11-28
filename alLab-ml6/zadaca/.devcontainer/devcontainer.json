@@ -1,0 +1,9 @@
+{
+  "name": "Lični dokumenti u Tuzli",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "if [ -f alLab-ml6/zadaca/requirements.txt ]; then cd alLab-ml6/zadaca; fi; python -m pip install -r requirements.txt",
+  "forwardPorts": [8501],
+  "portsAttributes": {
+    "8501": { "label": "Lični dokumenti u Tuzli", "onAutoForward": "openBrowser" }
+  }
+}
